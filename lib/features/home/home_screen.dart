@@ -1,14 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_theme.dart';
+import '../image_to_pdf/image_to_pdf_screen.dart';
+import '../image_compressor/image_compressor_screen.dart';
+import '../pdf_to_image/pdf_to_image_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
-
-  void showComingSoon(BuildContext context, String tool) {
-    ScaffoldMessenger.of(context)
-        .showSnackBar(SnackBar(content: Text('$tool is coming soon.')));
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -68,34 +66,48 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
             ),
+
             const SizedBox(height: 28),
+
             const Text(
               'Tools',
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
+
             const SizedBox(height: 16),
-            toolCard(
+
+            // Image to PDF
+            _toolCard(
               context,
               title: 'Image to PDF',
               description: 'Turn photos into PDF documents',
               icon: Icons.picture_as_pdf_outlined,
               color: const Color(0xFFDC2626),
+              screen: const ImageToPdfScreen(),
             ),
-            toolCard(
+
+            // Image Compressor
+            _toolCard(
               context,
               title: 'Image Compressor',
               description: 'Reduce image file size',
               icon: Icons.compress,
               color: AppTheme.primaryColor,
+              screen: const ImageCompressorScreen(),
             ),
-            toolCard(
+
+            // PDF to Image
+            _toolCard(
               context,
               title: 'PDF to Image',
-              description: 'Convert PDF pages into images',
+              description: 'Convert pages or extract embedded images',
               icon: Icons.image_outlined,
               color: const Color(0xFF2563EB),
+              screen: const PdfToImageScreen(),
             ),
+
             const SizedBox(height: 24),
+
             const Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -119,12 +131,13 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  Widget toolCard(
+  Widget _toolCard(
     BuildContext context, {
     required String title,
     required String description,
     required IconData icon,
     required Color color,
+    required Widget screen,
   }) {
     return Card(
       elevation: 0,
@@ -144,7 +157,10 @@ class HomeScreen extends StatelessWidget {
         title: Text(title, style: const TextStyle(fontWeight: FontWeight.bold)),
         subtitle: Text(description),
         trailing: const Icon(Icons.chevron_right),
-        onTap: () => showComingSoon(context, title),
+        onTap: () {
+          Navigator.of(context)
+              .push(MaterialPageRoute<void>(builder: (context) => screen));
+        },
       ),
     );
   }
