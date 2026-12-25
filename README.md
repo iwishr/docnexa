@@ -1,162 +1,116 @@
-# \# DocNexa — PDF \& Image Tools
 
-# 
+# DocNexa — PDF & Image Tools
 
-# Convert. Compress. Simplify.
+**Convert. Compress. Simplify.**
 
-# 
+DocNexa is a free, offline-first Android utility application built with Flutter and Dart. It provides practical PDF and image conversion tools with a simple, privacy-focused user experience.
 
-# DocNexa is an Android utility application built with Flutter
+## Features
 
-# and Dart, designed to provide fast, private, and offline
+- Image to PDF conversion
+- PDF to Image conversion
+- Image compression
+- Offline file processing
+- Simple and user-friendly interface
 
-# PDF and image conversion tools.
+## Privacy First
 
-# 
+DocNexa is designed to process files locally on the device. Its core conversion functionality does not require external conversion APIs, cloud processing, or user registration.
 
-# \## Planned Features
+## Technology Stack
 
-# 
+- Flutter
+- Dart
+- Material Design
+- Android SDK
+- Git and GitHub
 
-# \- Image to PDF Converter
+## Getting Started
 
-# \- Image Compressor
+### Prerequisites
 
-# \- PDF to Image Converter
+- Flutter SDK
+- Dart SDK
+- Android SDK
+- Git
 
-# \- Batch File Processing
+### Installation
 
-# \- File Preview and Sharing
+Clone the repository:
 
-# \- Recent Conversion History
+```bash
+git clone https://github.com/iwishr/docnexa.git
+cd docnexa
+```
 
-# \- Light and Dark Mode
+Install dependencies:
 
-# 
+```bash
+flutter pub get
+```
 
-# \## Privacy First
+Run the application:
 
-# 
+```bash
+flutter run
+```
 
-# DocNexa is designed to process files locally on the device,
+### Development Validation
 
-# without requiring external APIs, cloud servers, or user
+```bash
+flutter analyze
+flutter test
+```
 
-# registration for its core functionality.
+### Build Android APK
 
-# 
+```bash
+flutter build apk
+```
 
-# \## Technology Stack
+## Project Status
 
-# 
+DocNexa is under active development and Google Play testing.
 
-# \- Flutter
+The project focuses on improving document conversion functionality, application stability, performance, accessibility, and the overall user experience.
 
-# \- Dart
+## Roadmap
 
-# \- Material Design
+- [x] Project initialization
+- [x] Application architecture
+- [x] Home dashboard
+- [x] Image to PDF converter
+- [x] PDF to Image converter
+- [x] Image compressor
+- [ ] Expanded automated testing
+- [ ] Conversion performance improvements
+- [ ] Enhanced batch processing
+- [ ] Additional document utilities
+- [ ] Google Play production release
 
-# 
+## Contributing
 
-# \## Getting Started
+Bug reports, technical suggestions, feature requests, and documentation improvements are welcome.
 
-# 
+Please open a GitHub issue describing the proposed improvement or problem, including reproduction steps where applicable.
 
-# Clone the repository:
+## Security and Privacy
 
-# 
+Please do not include personal documents, private images, credentials, or sensitive information in public issues.
 
-# &#x20;   git clone https://github.com/iwishr/docnexa.git
+Security-related concerns should be reported privately to the maintainer.
 
-# 
+## Maintainer
 
-# Navigate to the project:
+**Pankaj Singh — iWishr**
 
-# 
+- GitHub: https://github.com/iwishr
+- Website: https://iwishr.com
 
-# &#x20;   cd docnexa
+## License
 
-# 
+An open-source license is pending selection. Public availability of this repository does not yet grant open-source redistribution rights.
 
-# Install dependencies:
+---
 
-# 
-
-# &#x20;   flutter pub get
-
-# 
-
-# Run the application:
-
-# 
-
-# &#x20;   flutter run
-
-# 
-
-# \## Project Status
-
-# 
-
-# Under active development.
-
-# 
-
-# The initial Flutter project has been created successfully.
-
-# The conversion tools are currently planned and have not
-
-# yet been implemented.
-
-# 
-
-# \## Roadmap
-
-# 
-
-# \- \[x] Project initialization
-
-# \- \[ ] Application architecture
-
-# \- \[ ] Home dashboard
-
-# \- \[ ] Image to PDF Converter
-
-# \- \[ ] Image Compressor
-
-# \- \[ ] PDF to Image Converter
-
-# \- \[ ] Testing and optimization
-
-# \- \[ ] Google Play Store release
-
-# 
-
-# \## Developer
-
-# 
-
-# Maintained by iwishr.
-
-# 
-
-# GitHub: https://github.com/iwishr
-
-# 
-
-# \## Contributions
-
-# 
-
-# Suggestions, feature requests, and bug reports are welcome.
-
-# 
-
-# \## License
-
-# 
-
-# An open-source license will be selected before the first release.
-
-
-
+Developed by iWishr with a focus on simplicity, privacy, and practical everyday utilities.
