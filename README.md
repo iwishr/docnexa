@@ -107,9 +107,17 @@ Security-related concerns should be reported privately to the maintainer.
 - GitHub: https://github.com/iwishr
 - Website: https://iwishr.com
 
+
 ## License
 
-An open-source license is pending selection. Public availability of this repository does not yet grant open-source redistribution rights.
+DocNexa's original source code is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party dependencies and components remain subject to their respective licenses.
+
+Copyright (c) 2026 Pankaj Singh.
+
 
 ---
 
