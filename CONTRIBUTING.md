@@ -53,7 +53,10 @@ Before submitting a pull request:
 - Avoid committing credentials or generated build files.
 - Confirm that you have the right to contribute the code.
 
-Source-code contributions must follow the project's applicable licensing terms. Licensing arrangements are currently under review.
+
+By submitting a contribution, you agree to license your original contribution under the project's MIT License and confirm that you have the right to do so. Any third-party materials must comply with their applicable licenses and retain all required copyright and license notices.
+
+
 
 ## Security Issues
 
