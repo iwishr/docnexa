@@ -68,9 +68,13 @@ flutter test
 flutter build apk
 ```
 
+
 ## Project Status
 
-DocNexa is under active development and Google Play testing.
+DocNexa is released on Google Play and remains under active development.
+
+Ongoing development focuses on application stability, document conversion performance, accessibility, privacy, and new utility features.
+
 
 The project focuses on improving document conversion functionality, application stability, performance, accessibility, and the overall user experience.
 
